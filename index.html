@@ -90,13 +90,13 @@ button.x{border-color:#d9a3a3;color:#a32d2d;padding:6px 10px}
   <h2>Your company (header)</h2>
   <div class="grid">
    <div class="full"><label for="logo">Company logo <small>(optional)</small></label><input type="file" id="logo" accept="image/*"><img id="logoT" class="thumb" alt="" hidden></div>
-   <div class="full"><label for="cn">Company name</label><input id="cn" placeholder="e.g. Brigz Scrap Trading"></div>
+   <div class="full"><label for="cn">Company name</label><input id="cn" placeholder="e.g. ABC Company"></div>
    <div class="full"><label for="ca">Company address <small>(optional)</small></label><input id="ca"></div>
    <div class="full"><label for="cp">Company number</label><input id="cp" inputmode="tel" placeholder="e.g. 0995-1234567"></div>
   </div>
   <div class="acts" style="margin-top:12px">
-   <button type="button" id="saveH" class="p">Save header on this device</button>
-   <button type="button" id="clearH">Clear saved details</button>
+   <button type="button" id="saveH" class="p">Save</button>
+   <button type="button" id="clearH">Clear</button>
    <span id="hs" class="hint" role="status"></span>
   </div>
  </section>
@@ -107,7 +107,7 @@ button.x{border-color:#d9a3a3;color:#a32d2d;padding:6px 10px}
   <div class="grid">
    <div><label for="dt">Date <span class="req">*</span></label><input type="date" id="dt"></div>
    <div><label for="cur">Currency symbol</label><input id="cur" value="₱" maxlength="4"></div>
-   <div class="full"><label for="to">To <span class="req">*</span> <small>(company name of the receiver)</small></label><input id="to"></div>
+   <div class="full"><label for="to">To <span class="req">*</span> <small>(company name of the receiver)</small></label><input id="to"><input id="cn" placeholder="e.g. Company X"></div>
    <div class="full"><label for="at">Attn <span class="req">*</span> <small>(contact person)</small></label><input id="at"></div>
    <div class="full"><label for="ad">Address <span class="req">*</span></label><input id="ad"></div>
   </div>
@@ -137,8 +137,8 @@ button.x{border-color:#d9a3a3;color:#a32d2d;padding:6px 10px}
    <div class="full"><label for="sg">Signature <small>(image, optional)</small></label><input type="file" id="sg" accept="image/*"><img id="sgT" class="thumb" alt="" hidden></div>
   </div>
   <div class="acts" style="margin-top:12px">
-   <button type="button" id="saveC" class="p">Save closing details on this device</button>
-   <button type="button" id="clearC">Clear saved details</button>
+   <button type="button" id="saveC" class="p">Save</button>
+   <button type="button" id="clearC">Clear</button>
    <span id="cs" class="hint" role="status"></span>
   </div>
  </section>
