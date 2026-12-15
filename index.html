@@ -7,6 +7,9 @@
 <meta name="description" content="Free quotation generator: fill in the details, preview, and download a PDF.">
 <meta name="theme-color" content="#2f5d4b">
 <link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Quotation">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧾</text></svg>">
 <style>
 :root{--ink:#1d2823;--mut:#5d6b65;--line:#d3dcd7;--bg:#edf1ee;--card:#fff;--acc:#2f5d4b;--acc2:#244a3b}
@@ -337,6 +340,11 @@ const DEV={
 })();
 
 if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+   if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('sw.js').catch(console.error);
+    });
+  }
 </script>
 </body>
 </html>
