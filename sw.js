@@ -1,6 +1,6 @@
 // Quotation Generator service worker
 // Bump CACHE_VERSION whenever you update the app so phones pick up the new files.
-const CACHE_VERSION = 'v1';
+const CACHE_VERSION = 'v2';
 const CACHE_NAME = 'quotation-generator-' + CACHE_VERSION;
 
 // Relative paths so it works under https://<user>.github.io/Quotation-Generator/
